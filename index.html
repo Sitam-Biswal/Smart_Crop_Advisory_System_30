@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Crop Advisory System</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🌾 Krishi Sathi</h1>
+            </div>
+            <nav class="nav">
+                <select id="languageSelect" class="language-select">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="ta">தமிழ்</option>
+                </select>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="welcome-section">
+                <h2 data-translate="welcome">Welcome to Smart Crop Advisory System</h2>
+                <p data-translate="subtitle">Your digital farming companion for better crop decisions</p>
+            </section>
+
+            <section class="weather-widget">
+                <div class="weather-card">
+                    <div class="weather-info">
+                        <span class="weather-icon">🌤️</span>
+                        <div class="weather-details">
+                            <h3 id="currentTemp">28°C</h3>
+                            <p id="weatherDesc">Partly Cloudy</p>
+                            <p id="location">Current Location</p>
+                        </div>
+                    </div>
+                    <div class="weather-advice">
+                        <p id="farmingAdvice">Good weather for field work today</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features-grid">
+                <div class="feature-card" onclick="navigateTo('pages/crop-recommendation.html')">
+                    <div class="feature-icon">🌱</div>
+                    <h3 data-translate="crop-recommendation">Crop Recommendation</h3>
+                    <p data-translate="crop-rec-desc">Get personalized crop suggestions based on your soil and climate</p>
+                </div>
+
+                <div class="feature-card" onclick="navigateTo('pages/weather.html')">
+                    <div class="feature-icon">🌦️</div>
+                    <h3 data-translate="weather-forecast">Weather Forecast</h3>
+                    <p data-translate="weather-desc">7-day weather forecast with farming tips</p>
+                </div>
+
+                <div class="feature-card" onclick="navigateTo('pages/market-prices.html')">
+                    <div class="feature-icon">💰</div>
+                    <h3 data-translate="market-prices">Market Prices</h3>
+                    <p data-translate="market-desc">Current crop prices and market trends</p>
+                </div>
+
+                <div class="feature-card" onclick="navigateTo('pages/pest-disease.html')">
+                    <div class="feature-icon">🐛</div>
+                    <h3 data-translate="pest-disease">Pest & Disease</h3>
+                    <p data-translate="pest-desc">Identify and treat crop pests and diseases</p>
+                </div>
+
+                <div class="feature-card" onclick="navigateTo('pages/agricultural-calendar.html')">
+                    <div class="feature-icon">📅</div>
+                    <h3 data-translate="farm-calendar">Farm Calendar</h3>
+                    <p data-translate="calendar-desc">Seasonal planting and harvesting schedule</p>
+                </div>
+
+                <div class="feature-card" onclick="navigateTo('pages/expert-contact.html')">
+                    <div class="feature-icon">👨‍🌾</div>
+                    <h3 data-translate="expert-contact">Expert Contact</h3>
+                    <p data-translate="expert-desc">Connect with agricultural experts and advisors</p>
+                </div>
+            </section>
+
+            <section class="quick-tips">
+                <h3 data-translate="daily-tips">Daily Farming Tips</h3>
+                <div class="tip-carousel">
+                    <div class="tip-card active">
+                        <p data-translate="tip1">Water your crops early morning or late evening to reduce evaporation losses</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-translate="footer-text">&copy; 2024 Smart Crop Advisory System. Supporting farmers for better harvests.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

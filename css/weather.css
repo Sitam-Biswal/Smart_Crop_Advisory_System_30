@@ -1,0 +1,295 @@
+/* Weather Page Specific Styles */
+
+.current-weather {
+    margin-bottom: var(--space-3xl);
+}
+
+.weather-card-large {
+    background: linear-gradient(135deg, #e1f5fe 0%, #b3e5fc 100%);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition-base);
+}
+
+.weather-card-large:hover {
+    transform: translateY(-2px);
+}
+
+.weather-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-xl);
+}
+
+.weather-icon-large {
+    font-size: 4rem;
+    margin-right: var(--space-xl);
+}
+
+.weather-details-large h3 {
+    font-size: 3rem;
+    color: var(--primary-dark);
+    margin: 0 0 var(--space-sm) 0;
+    font-weight: 700;
+}
+
+.weather-details-large p {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: var(--font-size-lg);
+}
+
+.weather-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: var(--space-lg);
+}
+
+.stat {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+.stat-label {
+    display: block;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-xs);
+}
+
+.stat-value {
+    display: block;
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+    color: var(--primary-dark);
+}
+
+/* Forecast Section */
+.forecast-section {
+    margin-bottom: var(--space-3xl);
+}
+
+.forecast-section h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: var(--space-md);
+}
+
+.forecast-card {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+}
+
+.forecast-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.forecast-day {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin-bottom: var(--space-sm);
+    font-weight: 500;
+}
+
+.forecast-icon {
+    font-size: 2rem;
+    margin-bottom: var(--space-sm);
+}
+
+.forecast-temps {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-sm);
+}
+
+.temp-high {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.temp-low {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.forecast-desc {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Farming Advice Section */
+.farming-advice-section {
+    margin-bottom: var(--space-3xl);
+}
+
+.farming-advice-section h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.advice-card {
+    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.advice-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.advice-content p {
+    font-size: var(--font-size-lg);
+    color: var(--primary-dark);
+    line-height: var(--line-height-relaxed);
+    margin: 0;
+}
+
+/* Alerts Section */
+.alerts-section h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.alerts-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.alert-card {
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.alert-card.info {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    border-left: 4px solid var(--info-blue);
+}
+
+.alert-card.warning {
+    background: linear-gradient(135deg, #fff3e0 0%, #ffcc02 100%);
+    border-left: 4px solid var(--warning-orange);
+}
+
+.alert-card.error {
+    background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+    border-left: 4px solid var(--error-red);
+}
+
+.alert-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.alert-content h4 {
+    color: var(--primary-dark);
+    margin: 0 0 var(--space-sm) 0;
+    font-size: var(--font-size-base);
+}
+
+.alert-content p {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    margin: 0;
+    line-height: var(--line-height-relaxed);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .weather-card-large {
+        padding: var(--space-xl);
+    }
+    
+    .weather-main {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-lg);
+    }
+    
+    .weather-icon-large {
+        margin: 0;
+        font-size: 3rem;
+    }
+    
+    .weather-details-large h3 {
+        font-size: 2.5rem;
+    }
+    
+    .weather-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-md);
+    }
+    
+    .forecast-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: var(--space-sm);
+    }
+    
+    .forecast-card {
+        padding: var(--space-md);
+    }
+    
+    .advice-card {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-md);
+    }
+    
+    .alert-card {
+        padding: var(--space-md);
+    }
+}
+
+@media (max-width: 480px) {
+    .weather-card-large {
+        padding: var(--space-lg);
+    }
+    
+    .weather-details-large h3 {
+        font-size: 2rem;
+    }
+    
+    .weather-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .forecast-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .advice-card {
+        padding: var(--space-lg);
+    }
+    
+    .advice-content p {
+        font-size: var(--font-size-base);
+    }
+}

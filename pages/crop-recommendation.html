@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Recommendation - Smart Crop Advisory</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/recommendation.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="../index.html">🌾 Smart Crop Advisory</a></h1>
+            </div>
+            <nav class="nav">
+                <button onclick="goBack()" class="back-btn">← Back</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="page-header">
+                <h2 data-translate="crop-recommendation">Crop Recommendation System</h2>
+                <p data-translate="rec-subtitle">Get personalized crop suggestions for your farm</p>
+            </section>
+
+            <section class="recommendation-form">
+                <form id="cropRecommendationForm" class="form">
+                    <div class="form-group">
+                        <label for="location" data-translate="location">Location/District:</label>
+                        <select id="location" required>
+                            <option value="">Select your district</option>
+                            <option value="bangalore">Bangalore, Karnataka</option>
+                            <option value="salem">Salem, Tamil Nadu</option>
+                            <option value="nashik">Nashik, Maharashtra</option>
+                            <option value="ludhiana">Ludhiana, Punjab</option>
+                            <option value="kota">Kota, Rajasthan</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="soilType" data-translate="soil-type">Soil Type:</label>
+                        <select id="soilType" required>
+                            <option value="">Select soil type</option>
+                            <option value="clay">Clay Soil</option>
+                            <option value="sandy">Sandy Soil</option>
+                            <option value="loamy">Loamy Soil</option>
+                            <option value="red">Red Soil</option>
+                            <option value="black">Black Soil</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="season" data-translate="season">Season:</label>
+                        <select id="season" required>
+                            <option value="">Select season</option>
+                            <option value="kharif">Kharif (June-October)</option>
+                            <option value="rabi">Rabi (November-March)</option>
+                            <option value="summer">Summer (April-May)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="farmSize" data-translate="farm-size">Farm Size (acres):</label>
+                        <select id="farmSize" required>
+                            <option value="">Select farm size</option>
+                            <option value="small">Small (0.5-2 acres)</option>
+                            <option value="medium">Medium (2-5 acres)</option>
+                            <option value="large">Large (5+ acres)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="waterSource" data-translate="water-source">Water Source:</label>
+                        <select id="waterSource" required>
+                            <option value="">Select water source</option>
+                            <option value="rain">Rain-fed</option>
+                            <option value="bore">Borewell</option>
+                            <option value="canal">Canal Irrigation</option>
+                            <option value="river">River/Pond</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" data-translate="get-recommendations">
+                        Get Crop Recommendations
+                    </button>
+                </form>
+            </section>
+
+            <section id="recommendationResults" class="results-section" style="display: none;">
+                <h3 data-translate="recommended-crops">Recommended Crops for Your Farm</h3>
+                <div id="cropResults" class="crop-results"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/crop-recommendation.js"></script>
+</body>
+</html>

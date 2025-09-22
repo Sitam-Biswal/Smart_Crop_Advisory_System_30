@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Prices - Smart Crop Advisory</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/market.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="../index.html">🌾 Smart Crop Advisory</a></h1>
+            </div>
+            <nav class="nav">
+                <button onclick="goBack()" class="back-btn">← Back</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="page-header">
+                <h2 data-translate="market-prices">Market Prices</h2>
+                <p data-translate="market-subtitle">Current crop prices and market trends</p>
+            </section>
+
+            <section class="market-filters">
+                <div class="filters">
+                    <select id="marketSelect" class="filter-select">
+                        <option value="bangalore">Bangalore Market</option>
+                        <option value="salem">Salem Market</option>
+                        <option value="nashik">Nashik Market</option>
+                        <option value="ludhiana">Ludhiana Market</option>
+                    </select>
+                    <select id="categorySelect" class="filter-select">
+                        <option value="all">All Categories</option>
+                        <option value="cereals">Cereals</option>
+                        <option value="pulses">Pulses</option>
+                        <option value="vegetables">Vegetables</option>
+                        <option value="fruits">Fruits</option>
+                        <option value="spices">Spices</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="price-highlights">
+                <h3 data-translate="price-highlights">Today's Price Highlights</h3>
+                <div class="highlights-grid">
+                    <div class="highlight-card up">
+                        <div class="highlight-icon">📈</div>
+                        <div class="highlight-content">
+                            <h4>Rice</h4>
+                            <p class="price">₹2,400/quintal</p>
+                            <p class="change">+₹200 (9.1%)</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card down">
+                        <div class="highlight-icon">📉</div>
+                        <div class="highlight-content">
+                            <h4>Wheat</h4>
+                            <p class="price">₹2,100/quintal</p>
+                            <p class="change">-₹150 (6.7%)</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card stable">
+                        <div class="highlight-icon">➡️</div>
+                        <div class="highlight-content">
+                            <h4>Tomato</h4>
+                            <p class="price">₹45/kg</p>
+                            <p class="change">+₹2 (4.6%)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="price-table-section">
+                <h3 data-translate="current-prices">Current Market Prices</h3>
+                <div class="table-container">
+                    <table class="price-table">
+                        <thead>
+                            <tr>
+                                <th data-translate="crop">Crop</th>
+                                <th data-translate="variety">Variety</th>
+                                <th data-translate="unit">Unit</th>
+                                <th data-translate="min-price">Min Price</th>
+                                <th data-translate="max-price">Max Price</th>
+                                <th data-translate="modal-price">Modal Price</th>
+                                <th data-translate="trend">Trend</th>
+                            </tr>
+                        </thead>
+                        <tbody id="priceTableBody">
+                            <!-- Table content will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="market-tips">
+                <h3 data-translate="selling-tips">Tips for Better Selling</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">🎯</div>
+                        <h4 data-translate="right-timing">Right Timing</h4>
+                        <p data-translate="timing-tip">Sell during peak demand periods for better prices</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">📦</div>
+                        <h4 data-translate="quality-grading">Quality & Grading</h4>
+                        <p data-translate="quality-tip">Proper grading and packaging increases market value</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">🚚</div>
+                        <h4 data-translate="transport">Transportation</h4>
+                        <p data-translate="transport-tip">Reduce transportation costs by group selling</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/market-prices.js"></script>
+</body>
+</html>

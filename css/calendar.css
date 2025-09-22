@@ -1,0 +1,539 @@
+/* Agricultural Calendar Specific Styles */
+
+.calendar-controls {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.controls {
+    display: flex;
+    gap: var(--space-md);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.control-select {
+    padding: var(--space-md);
+    border: 1px solid var(--medium-gray);
+    border-radius: var(--radius-md);
+    background-color: var(--white);
+    font-size: var(--font-size-base);
+    cursor: pointer;
+    transition: border-color var(--transition-fast);
+    min-width: 200px;
+}
+
+.control-select:hover, .control-select:focus {
+    border-color: var(--primary-green);
+    outline: none;
+}
+
+/* Current Month Activities */
+.current-month {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    margin-bottom: var(--space-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.current-month h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.current-activities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-lg);
+}
+
+.activity-card {
+    background: linear-gradient(135deg, var(--light-gray) 0%, #f8f9fa 100%);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    border-left: 4px solid var(--medium-gray);
+    transition: all var(--transition-base);
+}
+
+.activity-card.sowing {
+    border-left-color: var(--success-green);
+    background: linear-gradient(135deg, #e8f5e8 0%, #f1f8e9 100%);
+}
+
+.activity-card.harvest {
+    border-left-color: var(--accent-orange);
+    background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+}
+
+.activity-card.maintenance {
+    border-left-color: var(--accent-blue);
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+}
+
+.activity-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.activity-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: var(--space-md);
+}
+
+.activity-icon {
+    font-size: 1.5rem;
+    margin-right: var(--space-md);
+}
+
+.activity-title {
+    flex: 1;
+}
+
+.activity-title h4 {
+    color: var(--primary-dark);
+    margin: 0 0 var(--space-xs) 0;
+    font-size: var(--font-size-lg);
+}
+
+.activity-date {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.activity-description {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
+    margin: 0;
+}
+
+/* Seasonal Calendar */
+.seasonal-calendar {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    margin-bottom: var(--space-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.seasonal-calendar h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.season-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-xl);
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.season-tab {
+    background-color: var(--light-gray);
+    border: none;
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-size: var(--font-size-base);
+    transition: all var(--transition-base);
+    color: var(--text-secondary);
+}
+
+.season-tab.active,
+.season-tab:hover {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.season-content {
+    min-height: 300px;
+}
+
+.season-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-lg);
+}
+
+.season-card {
+    background-color: var(--light-gray);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    border: 2px solid transparent;
+    transition: all var(--transition-base);
+}
+
+.season-card:hover {
+    border-color: var(--primary-green);
+    box-shadow: var(--shadow-sm);
+}
+
+.season-card h4 {
+    color: var(--primary-green);
+    margin-bottom: var(--space-md);
+    font-size: var(--font-size-lg);
+}
+
+.crop-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.crop-list li {
+    padding: var(--space-sm) 0;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    border-bottom: 1px solid var(--medium-gray);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.crop-list li:last-child {
+    border-bottom: none;
+}
+
+.crop-timing {
+    font-size: var(--font-size-sm);
+    color: var(--primary-green);
+    font-weight: 500;
+}
+
+/* Monthly Calendar */
+.monthly-calendar {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    margin-bottom: var(--space-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.monthly-calendar h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+}
+
+.nav-btn {
+    background-color: var(--primary-green);
+    color: var(--white);
+    border: none;
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    font-size: var(--font-size-lg);
+    transition: background-color var(--transition-fast);
+}
+
+.nav-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+#currentMonthYear {
+    font-size: var(--font-size-xl);
+    color: var(--primary-dark);
+    margin: 0;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 1px;
+    background-color: var(--medium-gray);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.calendar-day {
+    background-color: var(--white);
+    padding: var(--space-md);
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.calendar-day.other-month {
+    background-color: var(--light-gray);
+    color: var(--text-secondary);
+}
+
+.calendar-day.today {
+    background-color: var(--primary-green);
+    color: var(--white);
+}
+
+.calendar-day.has-activity {
+    background-color: rgba(45, 106, 62, 0.1);
+}
+
+.day-number {
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+}
+
+.day-activities {
+    flex: 1;
+    font-size: var(--font-size-sm);
+}
+
+.activity-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: var(--space-xs);
+}
+
+.dot-sowing { background-color: var(--success-green); }
+.dot-harvest { background-color: var(--accent-orange); }
+.dot-maintenance { background-color: var(--accent-blue); }
+
+/* Crop Timeline */
+.crop-timeline {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    margin-bottom: var(--space-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.crop-timeline h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.timeline-container {
+    overflow-x: auto;
+}
+
+.timeline {
+    display: flex;
+    min-width: 800px;
+    gap: var(--space-md);
+}
+
+.timeline-item {
+    flex: 1;
+    text-align: center;
+}
+
+.timeline-month {
+    background-color: var(--primary-green);
+    color: var(--white);
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    margin-bottom: var(--space-md);
+}
+
+.timeline-activities {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.activity {
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-sm);
+    color: var(--white);
+}
+
+.activity.sowing { background-color: var(--success-green); }
+.activity.harvest { background-color: var(--accent-orange); }
+.activity.maintenance { background-color: var(--accent-blue); }
+
+/* Reminders */
+.reminders {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    box-shadow: var(--shadow-md);
+}
+
+.reminders h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.reminders-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.reminder-card {
+    background-color: var(--light-gray);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    border-left: 4px solid var(--warning-orange);
+    transition: all var(--transition-base);
+}
+
+.reminder-card:hover {
+    transform: translateX(4px);
+    box-shadow: var(--shadow-sm);
+}
+
+.reminder-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-sm);
+}
+
+.reminder-title {
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin: 0;
+}
+
+.reminder-date {
+    font-size: var(--font-size-sm);
+    color: var(--warning-orange);
+    font-weight: 500;
+}
+
+.reminder-description {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .control-select {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .current-month {
+        padding: var(--space-xl);
+    }
+    
+    .current-activities {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    
+    .activity-card {
+        padding: var(--space-lg);
+    }
+    
+    .seasonal-calendar {
+        padding: var(--space-xl);
+    }
+    
+    .season-info {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    
+    .monthly-calendar {
+        padding: var(--space-xl);
+    }
+    
+    .calendar-grid {
+        font-size: var(--font-size-sm);
+    }
+    
+    .calendar-day {
+        padding: var(--space-sm);
+        min-height: 60px;
+    }
+    
+    .crop-timeline {
+        padding: var(--space-xl);
+    }
+    
+    .timeline {
+        min-width: 600px;
+    }
+    
+    .reminders {
+        padding: var(--space-xl);
+    }
+}
+
+@media (max-width: 480px) {
+    .current-month {
+        padding: var(--space-lg);
+    }
+    
+    .seasonal-calendar {
+        padding: var(--space-lg);
+    }
+    
+    .season-tabs {
+        flex-direction: column;
+    }
+    
+    .season-tab {
+        width: 100%;
+    }
+    
+    .monthly-calendar {
+        padding: var(--space-lg);
+    }
+    
+    .calendar-header {
+        flex-direction: column;
+        gap: var(--space-md);
+    }
+    
+    .calendar-day {
+        padding: var(--space-xs);
+        min-height: 50px;
+    }
+    
+    .crop-timeline {
+        padding: var(--space-lg);
+    }
+    
+    .timeline {
+        min-width: 500px;
+    }
+    
+    .timeline-month {
+        font-size: var(--font-size-sm);
+        padding: var(--space-xs) var(--space-sm);
+    }
+    
+    .activity {
+        font-size: 10px;
+        padding: 2px 4px;
+    }
+    
+    .reminders {
+        padding: var(--space-lg);
+    }
+    
+    .reminder-card {
+        padding: var(--space-md);
+    }
+}

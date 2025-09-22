@@ -1,0 +1,341 @@
+/* Market Prices Specific Styles */
+
+.market-filters {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.filters {
+    display: flex;
+    gap: var(--space-md);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.filter-select {
+    padding: var(--space-md);
+    border: 1px solid var(--medium-gray);
+    border-radius: var(--radius-md);
+    background-color: var(--white);
+    font-size: var(--font-size-base);
+    cursor: pointer;
+    transition: border-color var(--transition-fast);
+    min-width: 200px;
+}
+
+.filter-select:hover, .filter-select:focus {
+    border-color: var(--primary-green);
+    outline: none;
+}
+
+/* Price Highlights */
+.price-highlights {
+    margin-bottom: var(--space-3xl);
+}
+
+.price-highlights h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-lg);
+}
+
+.highlight-card {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+    border-left: 4px solid var(--medium-gray);
+}
+
+.highlight-card.up {
+    border-left-color: var(--success-green);
+    background: linear-gradient(135deg, #e8f5e8 0%, var(--white) 100%);
+}
+
+.highlight-card.down {
+    border-left-color: var(--error-red);
+    background: linear-gradient(135deg, #ffebee 0%, var(--white) 100%);
+}
+
+.highlight-card.stable {
+    border-left-color: var(--accent-blue);
+    background: linear-gradient(135deg, #e3f2fd 0%, var(--white) 100%);
+}
+
+.highlight-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.highlight-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.highlight-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.highlight-content {
+    flex: 1;
+}
+
+.highlight-content h4 {
+    color: var(--primary-dark);
+    margin: 0 0 var(--space-xs) 0;
+    font-size: var(--font-size-lg);
+}
+
+.price {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--primary-green);
+    margin: 0;
+}
+
+.change {
+    font-size: var(--font-size-sm);
+    margin: 0;
+    font-weight: 600;
+}
+
+.highlight-card.up .change {
+    color: var(--success-green);
+}
+
+.highlight-card.down .change {
+    color: var(--error-red);
+}
+
+.highlight-card.stable .change {
+    color: var(--accent-blue);
+}
+
+/* Price Table */
+.price-table-section {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    margin-bottom: var(--space-3xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.price-table-section h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--font-size-sm);
+}
+
+.price-table th,
+.price-table td {
+    padding: var(--space-md);
+    text-align: left;
+    border-bottom: 1px solid var(--medium-gray);
+}
+
+.price-table th {
+    background-color: var(--light-gray);
+    font-weight: 600;
+    color: var(--primary-dark);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.price-table tr:hover {
+    background-color: rgba(45, 106, 62, 0.05);
+}
+
+.trend-up {
+    color: var(--success-green);
+    font-weight: 600;
+}
+
+.trend-down {
+    color: var(--error-red);
+    font-weight: 600;
+}
+
+.trend-stable {
+    color: var(--accent-blue);
+    font-weight: 600;
+}
+
+/* Price Trends Chart */
+.price-trends {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    margin-bottom: var(--space-3xl);
+    box-shadow: var(--shadow-sm);
+}
+
+.price-trends h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.trends-chart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    background-color: var(--light-gray);
+    border-radius: var(--radius-md);
+    padding: var(--space-lg);
+}
+
+#priceChart {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Market Tips */
+.market-tips h3 {
+    color: var(--primary-green);
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-lg);
+}
+
+.tip-card {
+    background-color: var(--white);
+    border-radius: var(--radius-lg);
+    padding: var(--space-xl);
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+}
+
+.tip-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.tip-icon {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-md);
+    display: block;
+}
+
+.tip-card h4 {
+    color: var(--primary-green);
+    margin-bottom: var(--space-md);
+    font-size: var(--font-size-lg);
+}
+
+.tip-card p {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+    line-height: var(--line-height-relaxed);
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .filters {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter-select {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .highlights-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    
+    .highlight-card {
+        padding: var(--space-lg);
+    }
+    
+    .price-table-section {
+        padding: var(--space-lg);
+    }
+    
+    .price-table {
+        font-size: var(--font-size-sm);
+    }
+    
+    .price-table th,
+    .price-table td {
+        padding: var(--space-sm);
+    }
+    
+    .price-trends {
+        padding: var(--space-lg);
+    }
+    
+    .tips-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    
+    .tip-card {
+        padding: var(--space-lg);
+    }
+}
+
+@media (max-width: 480px) {
+    .market-filters {
+        padding: var(--space-md);
+    }
+    
+    .highlight-card {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-sm);
+        padding: var(--space-md);
+    }
+    
+    .highlight-icon {
+        font-size: 1.5rem;
+    }
+    
+    .price-table-section {
+        padding: var(--space-md);
+    }
+    
+    .price-trends {
+        padding: var(--space-md);
+    }
+    
+    .tip-card {
+        padding: var(--space-md);
+    }
+    
+    .tip-icon {
+        font-size: 2rem;
+    }
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pest & Disease Management - Smart Crop Advisory</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pest-disease.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">🌾 Smart Crop Advisory</a></h1>
+            </div>
+            <nav class="nav">
+                <button onclick="goBack()" class="back-btn">← Back</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="page-header">
+                <h2 data-translate="pest-disease">Pest & Disease Management</h2>
+                <p data-translate="pest-subtitle">Identify and treat crop pests and diseases effectively</p>
+            </section>
+
+            <section class="identification-section">
+                <h3 data-translate="identify-problem">Identify Your Crop Problem</h3>
+                <div class="identification-form">
+                    <div class="form-group">
+                        <label for="cropType" data-translate="affected-crop">Affected Crop:</label>
+                        <select id="cropType">
+                            <option value="">Select crop</option>
+                            <option value="rice">Rice</option>
+                            <option value="wheat">Wheat</option>
+                            <option value="cotton">Cotton</option>
+                            <option value="tomato">Tomato</option>
+                            <option value="onion">Onion</option>
+                            <option value="potato">Potato</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="symptomType" data-translate="symptom-type">Symptom Type:</label>
+                        <select id="symptomType">
+                            <option value="">Select symptom</option>
+                            <option value="leaf">Leaf Problems</option>
+                            <option value="stem">Stem Issues</option>
+                            <option value="root">Root Problems</option>
+                            <option value="fruit">Fruit/Grain Issues</option>
+                            <option value="insects">Insect Damage</option>
+                        </select>
+                    </div>
+                    <button onclick="identifyProblem()" class="btn btn-primary" data-translate="identify">
+                        Identify Problem
+                    </button>
+                </div>
+            </section>
+
+            <section id="problemResults" class="results-section" style="display: none;">
+                <h3 data-translate="diagnosis-results">Diagnosis Results</h3>
+                <div id="diagnosisContent" class="diagnosis-content"></div>
+            </section>
+
+            <section class="common-problems">
+                <h3 data-translate="common-problems">Common Crop Problems</h3>
+                <div class="problems-grid">
+                    <div class="problem-card" onclick="showProblemDetails('aphids')">
+                        <div class="problem-image">🐛</div>
+                        <h4 data-translate="aphids">Aphids</h4>
+                        <p data-translate="aphids-desc">Small insects that suck plant sap</p>
+                    </div>
+                    <div class="problem-card" onclick="showProblemDetails('blast')">
+                        <div class="problem-image">🍃</div>
+                        <h4 data-translate="leaf-blast">Leaf Blast</h4>
+                        <p data-translate="blast-desc">Fungal disease affecting leaves</p>
+                    </div>
+                    <div class="problem-card" onclick="showProblemDetails('borer')">
+                        <div class="problem-image">🐛</div>
+                        <h4 data-translate="stem-borer">Stem Borer</h4>
+                        <p data-translate="borer-desc">Larvae boring into plant stems</p>
+                    </div>
+                    <div class="problem-card" onclick="showProblemDetails('blight')">
+                        <div class="problem-image">🦠</div>
+                        <h4 data-translate="blight">Blight</h4>
+                        <p data-translate="blight-desc">Bacterial disease causing wilting</p>
+                    </div>
+                    <div class="problem-card" onclick="showProblemDetails('whitefly')">
+                        <div class="problem-image">🦋</div>
+                        <h4 data-translate="whitefly">Whitefly</h4>
+                        <p data-translate="whitefly-desc">Small white flying insects</p>
+                    </div>
+                    <div class="problem-card" onclick="showProblemDetails('rust')">
+                        <div class="problem-image">🍂</div>
+                        <h4 data-translate="rust">Rust Disease</h4>
+                        <p data-translate="rust-desc">Fungal disease with orange spots</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="prevention-tips">
+                <h3 data-translate="prevention-tips">Prevention Tips</h3>
+                <div class="tips-container">
+                    <div class="tip-card">
+                        <div class="tip-icon">🌱</div>
+                        <h4 data-translate="crop-rotation">Crop Rotation</h4>
+                        <p data-translate="rotation-tip">Rotate crops annually to break pest cycles</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">💧</div>
+                        <h4 data-translate="water-management">Water Management</h4>
+                        <p data-translate="water-tip">Avoid overwatering to prevent fungal diseases</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">🧹</div>
+                        <h4 data-translate="field-hygiene">Field Hygiene</h4>
+                        <p data-translate="hygiene-tip">Remove crop residues and weeds regularly</p>
+                    </div>
+                    <div class="tip-card">
+                        <div class="tip-icon">🐞</div>
+                        <h4 data-translate="beneficial-insects">Beneficial Insects</h4>
+                        <p data-translate="beneficial-tip">Encourage natural predators in your field</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Problem Details Modal -->
+    <div id="problemModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeProblemModal()">&times;</span>
+            <div id="problemModalContent"></div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/pest-disease.js"></script>
+</body>
+</html>

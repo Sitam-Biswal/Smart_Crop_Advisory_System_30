@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Contact - Smart Crop Advisory</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/expert-contact.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">🌾 Smart Crop Advisory</a></h1>
+            </div>
+            <nav class="nav">
+                <button onclick="goBack()" class="back-btn">← Back</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="page-header">
+                <h2 data-translate="expert-contact">Expert Contact</h2>
+                <p data-translate="expert-subtitle">Connect with agricultural experts and advisors</p>
+            </section>
+
+            <section class="quick-help">
+                <h3 data-translate="quick-help">Quick Help</h3>
+                <div class="help-options">
+                    <div class="help-card" onclick="showContactForm('general')">
+                        <div class="help-icon">❓</div>
+                        <h4 data-translate="general-inquiry">General Inquiry</h4>
+                        <p data-translate="general-desc">Ask any farming related question</p>
+                    </div>
+                    <div class="help-card" onclick="showContactForm('pest')">
+                        <div class="help-icon">🐛</div>
+                        <h4 data-translate="pest-problem">Pest Problem</h4>
+                        <p data-translate="pest-help-desc">Get help with pest identification</p>
+                    </div>
+                    <div class="help-card" onclick="showContactForm('disease')">
+                        <div class="help-icon">🦠</div>
+                        <h4 data-translate="disease-problem">Disease Problem</h4>
+                        <p data-translate="disease-help-desc">Disease diagnosis and treatment</p>
+                    </div>
+                    <div class="help-card" onclick="showContactForm('soil')">
+                        <div class="help-icon">🌱</div>
+                        <h4 data-translate="soil-issue">Soil Issue</h4>
+                        <p data-translate="soil-help-desc">Soil testing and improvement advice</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-form-section" id="contactFormSection" style="display: none;">
+                <h3 data-translate="contact-expert">Contact Expert</h3>
+                <form id="expertContactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="farmerName" data-translate="your-name">Your Name:</label>
+                        <input type="text" id="farmerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="farmerPhone" data-translate="phone-number">Phone Number:</label>
+                        <input type="tel" id="farmerPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="farmerLocation" data-translate="location">Location:</label>
+                        <input type="text" id="farmerLocation" placeholder="Village, District, State" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="problemType" data-translate="problem-type">Problem Type:</label>
+                        <select id="problemType" required>
+                            <option value="">Select problem type</option>
+                            <option value="crop-selection">Crop Selection</option>
+                            <option value="pest-control">Pest Control</option>
+                            <option value="disease-management">Disease Management</option>
+                            <option value="soil-health">Soil Health</option>
+                            <option value="irrigation">Irrigation</option>
+                            <option value="fertilizer">Fertilizer Application</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="problemDescription" data-translate="problem-description">Problem Description:</label>
+                        <textarea id="problemDescription" rows="4" placeholder="Describe your problem in detail..." required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="urgency" data-translate="urgency-level">Urgency Level:</label>
+                        <select id="urgency" required>
+                            <option value="low">Low - General Advice</option>
+                            <option value="medium">Medium - Need guidance soon</option>
+                            <option value="high">High - Urgent problem</option>
+                            <option value="critical">Critical - Emergency</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-translate="submit-query">
+                        Submit Query
+                    </button>
+                </form>
+            </section>
+
+            <section class="experts-directory">
+                <h3 data-translate="expert-directory">Expert Directory</h3>
+                <div class="experts-grid">
+                    <div class="expert-card">
+                        <div class="expert-avatar">👨‍🌾</div>
+                        <div class="expert-info">
+                            <h4>Dr. Rajesh Kumar</h4>
+                            <p class="expert-specialty">Crop Protection Specialist</p>
+                            <p class="expert-location">Karnataka Agricultural University</p>
+                            <div class="expert-contact">
+                                <span>📞 +91-9876543210</span>
+                                <span>✉️ rajesh.kumar@kau.edu</span>
+                            </div>
+                        </div>
+                        <button onclick="contactExpert('rajesh')" class="btn btn-secondary">Contact</button>
+                    </div>
+
+                    <div class="expert-card">
+                        <div class="expert-avatar">👩‍🌾</div>
+                        <div class="expert-info">
+                            <h4>Dr. Priya Sharma</h4>
+                            <p class="expert-specialty">Soil Health Expert</p>
+                            <p class="expert-location">IARI, New Delhi</p>
+                            <div class="expert-contact">
+                                <span>📞 +91-9876543211</span>
+                                <span>✉️ priya.sharma@iari.edu</span>
+                            </div>
+                        </div>
+                        <button onclick="contactExpert('priya')" class="btn btn-secondary">Contact</button>
+                    </div>
+
+                    <div class="expert-card">
+                        <div class="expert-avatar">👨‍🌾</div>
+                        <div class="expert-info">
+                            <h4>Dr. Suresh Patel</h4>
+                            <p class="expert-specialty">Irrigation Specialist</p>
+                            <p class="expert-location">Gujarat Agricultural University</p>
+                            <div class="expert-contact">
+                                <span>📞 +91-9876543212</span>
+                                <span>✉️ suresh.patel@gau.edu</span>
+                            </div>
+                        </div>
+                        <button onclick="contactExpert('suresh')" class="btn btn-secondary">Contact</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="government-contacts">
+                <h3 data-translate="govt-contacts">Government Contacts</h3>
+                <div class="govt-cards">
+                    <div class="govt-card">
+                        <div class="govt-icon">🏛️</div>
+                        <div class="govt-info">
+                            <h4 data-translate="extension-officer">Agricultural Extension Officer</h4>
+                            <p data-translate="extension-desc">Local agricultural guidance and support</p>
+                            <div class="contact-info">
+                                <span>📞 Toll Free: 1800-180-1551</span>
+                                <span>🌐 agricoop.gov.in</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="govt-card">
+                        <div class="govt-icon">🌾</div>
+                        <div class="govt-info">
+                            <h4 data-translate="kisan-call-center">Kisan Call Center</h4>
+                            <p data-translate="kisan-desc">24x7 agricultural helpline service</p>
+                            <div class="contact-info">
+                                <span>📞 Toll Free: 1800-180-1551</span>
+                                <span>💬 Available in local languages</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="govt-card">
+                        <div class="govt-icon">💰</div>
+                        <div class="govt-info">
+                            <h4 data-translate="pm-kisan">PM-KISAN Helpline</h4>
+                            <p data-translate="pm-kisan-desc">Support for farmer income scheme</p>
+                            <div class="contact-info">
+                                <span>📞 Toll Free: 155-261</span>
+                                <span>✉️ pmkisan-ict@gov.in</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="faq-section">
+                <h3 data-translate="faq">Frequently Asked Questions</h3>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>How quickly can I get a response from experts?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Response times vary based on urgency: Critical issues within 2 hours, high priority within 24 hours, and general queries within 2-3 days.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Is there any charge for expert consultation?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Basic consultation through this platform is free for small and marginal farmers. Specialized services may have nominal charges.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Can I get help in my local language?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we have experts who can communicate in Hindi, Tamil, Telugu, Kannada, Marathi, Gujarati, Punjabi, and other regional languages.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/expert-contact.js"></script>
+</body>
+</html>
